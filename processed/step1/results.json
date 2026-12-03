@@ -1,0 +1,32 @@
+{
+  "clustering": {
+    "k": 3,
+    "n_scenes": 19,
+    "n_categories": 3,
+    "ARI": 0.5135135135135135,
+    "NMI": 0.6312199841839373,
+    "silhouette": 0.3786861464577823,
+    "best_k_silhouette": 2
+  },
+  "classification": {
+    "logreg": {
+      "best_params": {
+        "logisticregression__C": 0.01
+      },
+      "cv_f1_macro_mean": 0.0,
+      "cv_f1_macro_std": 0.0,
+      "cv_accuracy": 0.0
+    },
+    "random_forest": {
+      "best_params": {
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "n_estimators": 200
+      },
+      "cv_f1_macro_mean": 0.0,
+      "cv_f1_macro_std": 0.0,
+      "cv_accuracy": 0.0
+    },
+    "best_model": "logreg"
+  }
+}

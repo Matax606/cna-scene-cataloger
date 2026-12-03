@@ -1,0 +1,20 @@
+﻿scene_uid,split,category,pred_logreg,pred_random_forest,description_gabarit
+vid0022_ord001_r0000,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord002_r0001,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0022_ord003_r0002,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord004_r0003,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0022_ord005_r0004,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord006_r0005,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0022_ord007_r0006,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord008_r0007,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0022_ord009_r0008,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord010_r0009,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0022_ord011_r0010,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord012_r0011,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0023_ord001_r0012,train,Plan de coupe,Entraînement,Entraînement,Scène de type Entraînement
+vid0023_ord002_r0013,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
+vid0023_ord003_r0014,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
+vid0023_ord004_r0015,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
+vid0023_ord005_r0016,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
+vid0023_ord006_r0017,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
+vid0023_ord007_r0018,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
