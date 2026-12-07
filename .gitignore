@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+processed/audio/
+processed/clips/
+.DS_Store
