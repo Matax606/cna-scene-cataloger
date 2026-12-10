@@ -1,0 +1,22 @@
+
+--- random_forest — validation croisée (train + val) (1062 scènes) ---
+  Accuracy             : 0.723
+                         macro    pondéré
+  Precision            : 0.360    0.633
+  Recall               : 0.250    0.723
+  F1-score             : 0.243    0.665
+
+  Détail par catégorie (support = nombre de scènes) :
+               precision    recall  f1-score   support
+
+   Conférence      0.000     0.000     0.000       136
+ Entraînement      1.000     0.059     0.111        17
+       Espace      0.000     0.000     0.000        18
+      Famille      0.000     0.000     0.000         2
+    Interview      0.000     0.000     0.000         2
+Plan de coupe      0.815     0.791     0.803       278
+    Programme      0.704     0.898     0.789       609
+
+     accuracy                          0.723      1062
+    macro avg      0.360     0.250     0.243      1062
+ weighted avg      0.633     0.723     0.665      1062

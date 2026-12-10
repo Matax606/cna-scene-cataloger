@@ -1,0 +1,12 @@
+﻿mesure,categorie,paires,moyenne,ecart_en_ecart_type,hasard
+similarité clip_ViT-B-16,même émission,10526,0.693,0.7831,
+similarité clip_ViT-B-16,"même vidéo, autre émission",10808,0.6432,0.4361,
+similarité clip_ViT-B-16,vidéos différentes,656696,0.5806,0.0,
+plus proche voisin clip_ViT-B-16,"même vidéo, autre émission",785,0.4331,,0.0239
+similarité basic,même émission,10526,0.307,1.1116,
+similarité basic,"même vidéo, autre émission",10808,0.2603,0.9465,
+similarité basic,vidéos différentes,656696,-0.0069,0.0,
+plus proche voisin basic,"même vidéo, autre émission",785,0.4217,,0.0239
+Jaccard des étiquettes,même émission,10526,0.5392,,
+Jaccard des étiquettes,"même vidéo, autre émission",10808,0.3448,,
+Jaccard des étiquettes,vidéos différentes,656696,0.1155,,

@@ -1,0 +1,22 @@
+
+--- logreg — validation croisée (train + val) (1062 scènes) ---
+  Accuracy             : 0.597
+                         macro    pondéré
+  Precision            : 0.254    0.619
+  Recall               : 0.294    0.597
+  F1-score             : 0.263    0.605
+
+  Détail par catégorie (support = nombre de scènes) :
+               precision    recall  f1-score   support
+
+   Conférence      0.044     0.037     0.040       136
+ Entraînement      0.182     0.235     0.205        17
+       Espace      0.092     0.333     0.145        18
+      Famille      0.000     0.000     0.000         2
+    Interview      0.000     0.000     0.000         2
+Plan de coupe      0.731     0.802     0.765       278
+    Programme      0.728     0.650     0.687       609
+
+     accuracy                          0.597      1062
+    macro avg      0.254     0.294     0.263      1062
+ weighted avg      0.619     0.597     0.605      1062

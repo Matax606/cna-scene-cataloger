@@ -1,32 +1,268 @@
 {
   "clustering": {
-    "k": 3,
-    "n_scenes": 19,
-    "n_categories": 3,
-    "ARI": 0.5135135135135135,
-    "NMI": 0.6312199841839373,
-    "silhouette": 0.3786861464577823,
-    "best_k_silhouette": 2
+    "k": 7,
+    "n_scenes": 1165,
+    "n_categories": 7,
+    "ARI": 0.08809564526119054,
+    "NMI": 0.16003583794492204,
+    "silhouette": 0.12046892779909821,
+    "best_k_silhouette": 19
   },
   "classification": {
     "logreg": {
       "best_params": {
-        "logisticregression__C": 0.01
+        "logisticregression__C": 1
       },
-      "cv_f1_macro_mean": 0.0,
-      "cv_f1_macro_std": 0.0,
-      "cv_accuracy": 0.0
+      "cv_f1_macro_mean": 0.3014451540438985,
+      "cv_f1_macro_std": 0.05585295634652609,
+      "cv": {
+        "accuracy": 0.5969868173258004,
+        "n_scenes": 1062,
+        "precision_macro": 0.2538677486718394,
+        "recall_macro": 0.29397096223753705,
+        "f1_macro": 0.26308840344458706,
+        "precision_weighted": 0.6189195411461207,
+        "recall_weighted": 0.5969868173258004,
+        "f1_weighted": 0.6050153903491888,
+        "per_class": {
+          "Conférence": {
+            "precision": 0.043859649122807015,
+            "recall": 0.03676470588235294,
+            "f1-score": 0.04,
+            "support": 136.0
+          },
+          "Entraînement": {
+            "precision": 0.18181818181818182,
+            "recall": 0.23529411764705882,
+            "f1-score": 0.20512820512820512,
+            "support": 17.0
+          },
+          "Espace": {
+            "precision": 0.09230769230769231,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.14457831325301204,
+            "support": 18.0
+          },
+          "Famille": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "Interview": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "Plan de coupe": {
+            "precision": 0.7311475409836066,
+            "recall": 0.802158273381295,
+            "f1-score": 0.7650085763293311,
+            "support": 278.0
+          },
+          "Programme": {
+            "precision": 0.7279411764705882,
+            "recall": 0.6502463054187192,
+            "f1-score": 0.6869037294015612,
+            "support": 609.0
+          },
+          "accuracy": 0.5969868173258004,
+          "macro avg": {
+            "precision": 0.2538677486718394,
+            "recall": 0.29397096223753705,
+            "f1-score": 0.26308840344458706,
+            "support": 1062.0
+          },
+          "weighted avg": {
+            "precision": 0.6189195411461207,
+            "recall": 0.5969868173258004,
+            "f1-score": 0.6050153903491888,
+            "support": 1062.0
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.6893203883495146,
+        "n_scenes": 103,
+        "precision_macro": 0.4340350877192982,
+        "recall_macro": 0.4847863247863248,
+        "f1_macro": 0.43741195741195743,
+        "precision_weighted": 0.8513881791858285,
+        "recall_weighted": 0.6893203883495146,
+        "f1_weighted": 0.7528764421968306,
+        "per_class": {
+          "Conférence": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "Entraînement": {
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1-score": 0.6666666666666666,
+            "support": 1.0
+          },
+          "Espace": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "Plan de coupe": {
+            "precision": 0.7368421052631579,
+            "recall": 0.7777777777777778,
+            "f1-score": 0.7567567567567568,
+            "support": 36.0
+          },
+          "Programme": {
+            "precision": 0.9333333333333333,
+            "recall": 0.6461538461538462,
+            "f1-score": 0.7636363636363637,
+            "support": 65.0
+          },
+          "accuracy": 0.6893203883495146,
+          "macro avg": {
+            "precision": 0.4340350877192982,
+            "recall": 0.4847863247863248,
+            "f1-score": 0.43741195741195743,
+            "support": 103.0
+          },
+          "weighted avg": {
+            "precision": 0.8513881791858285,
+            "recall": 0.6893203883495146,
+            "f1-score": 0.7528764421968306,
+            "support": 103.0
+          }
+        }
+      }
     },
     "random_forest": {
       "best_params": {
         "max_depth": null,
-        "min_samples_leaf": 1,
-        "n_estimators": 200
+        "min_samples_leaf": 3,
+        "n_estimators": 500
       },
-      "cv_f1_macro_mean": 0.0,
-      "cv_f1_macro_std": 0.0,
-      "cv_accuracy": 0.0
+      "cv_f1_macro_mean": 0.30168608336885727,
+      "cv_f1_macro_std": 0.04081000452933033,
+      "cv": {
+        "accuracy": 0.7231638418079096,
+        "n_scenes": 1062,
+        "precision_macro": 0.3598292169720741,
+        "recall_macro": 0.24976917087847297,
+        "f1_macro": 0.24333608692315675,
+        "precision_weighted": 0.633002116994584,
+        "recall_weighted": 0.7231638418079096,
+        "f1_weighted": 0.6645927847626887,
+        "per_class": {
+          "Conférence": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 136.0
+          },
+          "Entraînement": {
+            "precision": 1.0,
+            "recall": 0.058823529411764705,
+            "f1-score": 0.1111111111111111,
+            "support": 17.0
+          },
+          "Espace": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 18.0
+          },
+          "Famille": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "Interview": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "Plan de coupe": {
+            "precision": 0.8148148148148148,
+            "recall": 0.7913669064748201,
+            "f1-score": 0.8029197080291971,
+            "support": 278.0
+          },
+          "Programme": {
+            "precision": 0.703989703989704,
+            "recall": 0.8981937602627258,
+            "f1-score": 0.7893217893217893,
+            "support": 609.0
+          },
+          "accuracy": 0.7231638418079096,
+          "macro avg": {
+            "precision": 0.3598292169720741,
+            "recall": 0.24976917087847297,
+            "f1-score": 0.24333608692315675,
+            "support": 1062.0
+          },
+          "weighted avg": {
+            "precision": 0.633002116994584,
+            "recall": 0.7231638418079096,
+            "f1-score": 0.6645927847626887,
+            "support": 1062.0
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.8640776699029126,
+        "n_scenes": 103,
+        "precision_macro": 0.4509109311740891,
+        "recall_macro": 0.4197649572649573,
+        "f1_macro": 0.4285632578357355,
+        "precision_weighted": 0.8674973468024054,
+        "recall_weighted": 0.8640776699029126,
+        "f1_weighted": 0.8547509734281329,
+        "per_class": {
+          "Conférence": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "Entraînement": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "Plan de coupe": {
+            "precision": 0.9615384615384616,
+            "recall": 0.6944444444444444,
+            "f1-score": 0.8064516129032258,
+            "support": 36.0
+          },
+          "Programme": {
+            "precision": 0.8421052631578947,
+            "recall": 0.9846153846153847,
+            "f1-score": 0.9078014184397163,
+            "support": 65.0
+          },
+          "accuracy": 0.8640776699029126,
+          "macro avg": {
+            "precision": 0.4509109311740891,
+            "recall": 0.4197649572649573,
+            "f1-score": 0.4285632578357355,
+            "support": 103.0
+          },
+          "weighted avg": {
+            "precision": 0.8674973468024054,
+            "recall": 0.8640776699029126,
+            "f1-score": 0.8547509734281329,
+            "support": 103.0
+          }
+        }
+      }
     },
-    "best_model": "logreg"
+    "best_model": "random_forest"
   }
 }

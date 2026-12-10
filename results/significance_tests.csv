@@ -1,0 +1,10 @@
+﻿test,A,observe,si_aucun_lien,p
+permutation clip_ViT-B-16,écart de similarité (même vidéo autre émission - vidéos différentes),0.06250940186996712,-0.0009959139328070312,0.000999000999000999
+permutation clip_ViT-B-16,plus proche voisin hors émission dans la même vidéo,0.29012875536480687,0.06312703862660944,0.000999000999000999
+permutation basic,écart de similarité (même vidéo autre émission - vidéos différentes),0.26753929277105676,0.00047444822305166745,0.000999000999000999
+permutation basic,plus proche voisin hors émission dans la même vidéo,0.28240343347639485,0.06325836909871245,0.000999000999000999
+permutation étiquettes,écart de Jaccard des étiquettes (même vidéo autre émission - vidéos différentes),0.23029641815459584,-0.0007865255414854524,0.000999000999000999
+clustering clip_ViT-B-16,paires de scènes dans le même cluster (même vidéo autre émission - vidéos différentes),0.164326919478982,5.914684373644571e-05,0.000999000999000999
+clustering clip_ViT-B-16,émissions (>= 3 scènes) d'une même vidéo dans le même cluster,0.024390243902439025,0.0001951219512195122,0.008991008991008992
+clustering basic,paires de scènes dans le même cluster (même vidéo autre émission - vidéos différentes),0.11209447898390414,0.00025318802569782213,0.000999000999000999
+clustering basic,émissions (>= 3 scènes) d'une même vidéo dans le même cluster,0.024390243902439025,0.0001951219512195122,0.008991008991008992

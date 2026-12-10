@@ -1,20 +1,1166 @@
 ﻿scene_uid,split,category,pred_logreg,pred_random_forest,description_gabarit
-vid0022_ord001_r0000,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord001_r0000,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
 vid0022_ord002_r0001,train,Entraînement,Programme,Programme,Scène de type Programme
-vid0022_ord003_r0002,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord003_r0002,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
 vid0022_ord004_r0003,train,Entraînement,Programme,Programme,Scène de type Programme
-vid0022_ord005_r0004,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord005_r0004,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
 vid0022_ord006_r0005,train,Entraînement,Programme,Programme,Scène de type Programme
-vid0022_ord007_r0006,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord007_r0006,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
 vid0022_ord008_r0007,train,Entraînement,Programme,Programme,Scène de type Programme
-vid0022_ord009_r0008,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord009_r0008,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
 vid0022_ord010_r0009,train,Entraînement,Programme,Programme,Scène de type Programme
-vid0022_ord011_r0010,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0022_ord011_r0010,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
 vid0022_ord012_r0011,train,Entraînement,Programme,Programme,Scène de type Programme
-vid0023_ord001_r0012,train,Plan de coupe,Entraînement,Entraînement,Scène de type Entraînement
-vid0023_ord002_r0013,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
-vid0023_ord003_r0014,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
-vid0023_ord004_r0015,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
-vid0023_ord005_r0016,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
-vid0023_ord006_r0017,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
-vid0023_ord007_r0018,train,Programme,Entraînement,Entraînement,Scène de type Entraînement
+vid0023_ord001_r0012,train,Plan de coupe,Entraînement,Programme,Scène de type Programme
+vid0023_ord002_r0013,train,Programme,Entraînement,Programme,Scène de type Programme
+vid0023_ord003_r0014,train,Programme,Entraînement,Programme,Scène de type Programme
+vid0023_ord004_r0015,train,Programme,Entraînement,Programme,Scène de type Programme
+vid0023_ord005_r0016,train,Programme,Entraînement,Programme,Scène de type Programme
+vid0023_ord006_r0017,train,Programme,Entraînement,Programme,Scène de type Programme
+vid0023_ord007_r0018,train,Programme,Entraînement,Programme,Scène de type Programme
+vid0024_ord001_r0019,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0024_ord002_r0020,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0024_ord003_r0021,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0024_ord004_r0022,val,Programme,Programme,Programme,Scène de type Programme
+vid0024_ord005_r0023,val,Programme,Entraînement,Programme,Scène de type Programme
+vid0024_ord006_r0024,val,Programme,Entraînement,Programme,Scène de type Programme
+vid0024_ord007_r0025,val,Programme,Programme,Programme,Scène de type Programme
+vid0024_ord008_r0026,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0024_ord009_r0027,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0024_ord010_r0028,val,Programme,Entraînement,Programme,Scène de type Programme
+vid0025_ord001_r0029,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0025_ord002_r0030,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0025_ord003_r0031,train,Programme,Programme,Programme,Scène de type Programme
+vid0025_ord004_r0032,train,Programme,Programme,Programme,Scène de type Programme
+vid0025_ord005_r0033,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0026_ord001_r0034,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord002_r0035,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord003_r0036,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord004_r0037,val,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0026_ord005_r0038,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord006_r0039,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord007_r0040,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord008_r0041,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord009_r0042,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord010_r0043,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord011_r0044,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord012_r0045,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord013_r0046,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord014_r0047,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord015_r0048,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord016_r0049,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord017_r0050,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord018_r0051,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord019_r0052,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord020_r0053,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord021_r0054,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord022_r0055,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord023_r0056,val,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0026_ord024_r0057,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord025_r0058,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord026_r0059,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord027_r0060,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord028_r0061,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord029_r0062,val,Plan de coupe,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0026_ord030_r0063,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0026_ord031_r0064,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord032_r0065,val,Programme,Programme,Programme,Scène de type Programme
+vid0026_ord033_r0066,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0028_ord001_r0067,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord002_r0068,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord003_r0069,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord004_r0070,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord005_r0071,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord006_r0072,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord007_r0073,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord008_r0074,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord009_r0075,train,Programme,Programme,Programme,Scène de type Programme
+vid0028_ord010_r0076,train,Programme,Programme,Programme,Scène de type Programme
+vid0029_ord001_r0077,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0029_ord002_r0078,val,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0029_ord003_r0079,val,Programme,Programme,Programme,Scène de type Programme
+vid0029_ord004_r0080,val,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0030_ord001_r0081,test,Plan de coupe,Espace,Programme,Scène de type Programme
+vid0031_ord001_r0082,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0031_ord002_r0083,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0031_ord003_r0084,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord004_r0085,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord005_r0086,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord006_r0087,train,Programme,Conférence,Programme,Scène de type Programme
+vid0031_ord007_r0088,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord008_r0089,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord009_r0090,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord010_r0091,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord011_r0092,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord012_r0093,train,Programme,Conférence,Programme,Scène de type Programme
+vid0031_ord013_r0094,train,Programme,Conférence,Programme,Scène de type Programme
+vid0031_ord014_r0095,train,Programme,Espace,Programme,Scène de type Programme
+vid0031_ord015_r0096,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord016_r0097,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord017_r0098,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord018_r0099,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0031_ord019_r0100,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord020_r0101,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord021_r0102,train,Programme,Conférence,Conférence,Scène de type Conférence
+vid0031_ord022_r0103,train,Programme,Conférence,Programme,Scène de type Programme
+vid0031_ord023_r0104,train,Programme,Programme,Programme,Scène de type Programme
+vid0031_ord024_r0105,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0032_ord001_r0106,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0032_ord002_r0107,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0032_ord003_r0108,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0032_ord004_r0109,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0032_ord005_r0110,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord006_r0111,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0032_ord007_r0112,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord008_r0113,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord009_r0114,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord010_r0115,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord011_r0116,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0032_ord012_r0117,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord013_r0118,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord014_r0119,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord015_r0120,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord016_r0121,train,Programme,Conférence,Programme,Scène de type Programme
+vid0032_ord017_r0122,train,Programme,Programme,Programme,Scène de type Programme
+vid0032_ord018_r0123,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0032_ord019_r0124,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0034_ord001_r0125,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0034_ord002_r0126,val,Programme,Espace,Programme,Scène de type Programme
+vid0034_ord003_r0127,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0034_ord004_r0128,val,Programme,Programme,Programme,Scène de type Programme
+vid0034_ord005_r0129,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0034_ord006_r0130,val,Programme,Programme,Programme,Scène de type Programme
+vid0034_ord007_r0131,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0034_ord008_r0132,val,Programme,Espace,Espace,Scène de type Espace
+vid0034_ord009_r0133,val,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0034_ord010_r0134,val,Programme,Espace,Espace,Scène de type Espace
+vid0034_ord011_r0135,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0035_ord001_r0136,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0035_ord002_r0137,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0035_ord003_r0138,train,Programme,Programme,Programme,Scène de type Programme
+vid0035_ord004_r0139,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0035_ord005_r0140,train,Programme,Conférence,Programme,Scène de type Programme
+vid0035_ord006_r0141,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0035_ord007_r0142,train,Programme,Programme,Programme,Scène de type Programme
+vid0035_ord008_r0143,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0035_ord009_r0144,train,Programme,Programme,Programme,Scène de type Programme
+vid0035_ord010_r0145,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0035_ord011_r0146,train,Programme,Conférence,Programme,Scène de type Programme
+vid0036_ord001_r0147,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord001_r0148,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord002_r0149,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord003_r0150,train,Programme,Espace,Programme,Scène de type Programme
+vid0037_ord004_r0151,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord005_r0152,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord006_r0153,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord007_r0154,train,Programme,Entraînement,Programme,Scène de type Programme
+vid0037_ord008_r0155,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord009_r0156,train,Programme,Interview,Programme,Scène de type Programme
+vid0037_ord010_r0157,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0037_ord011_r0158,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord012_r0159,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord013_r0160,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord014_r0161,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord015_r0162,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord016_r0163,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord017_r0164,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord018_r0165,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord019_r0166,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord020_r0167,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord021_r0168,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord022_r0169,train,Programme,Espace,Programme,Scène de type Programme
+vid0037_ord023_r0170,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord024_r0171,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord025_r0172,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord026_r0173,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord027_r0174,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord028_r0175,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord029_r0176,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord030_r0177,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord031_r0178,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord032_r0179,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord033_r0180,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord034_r0181,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord035_r0182,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord036_r0183,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord037_r0184,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord038_r0185,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord039_r0186,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord040_r0187,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0037_ord041_r0188,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord042_r0189,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord043_r0190,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord044_r0191,train,Programme,Espace,Programme,Scène de type Programme
+vid0037_ord045_r0192,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord046_r0193,train,Programme,Espace,Programme,Scène de type Programme
+vid0037_ord047_r0194,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord048_r0195,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord049_r0196,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord050_r0197,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0037_ord051_r0198,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord052_r0199,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord053_r0200,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord054_r0201,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord055_r0202,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord056_r0203,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord057_r0204,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord058_r0205,train,Programme,Conférence,Programme,Scène de type Programme
+vid0037_ord059_r0206,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord060_r0207,train,Programme,Programme,Programme,Scène de type Programme
+vid0037_ord061_r0208,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0037_ord062_r0209,train,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord001_r0210,val,Plan de coupe,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord002_r0211,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord003_r0212,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord004_r0213,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord005_r0214,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord006_r0215,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord007_r0216,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord008_r0217,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0038_ord009_r0218,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord010_r0219,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0038_ord011_r0220,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord012_r0221,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord013_r0222,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord014_r0223,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord015_r0224,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord016_r0225,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord017_r0226,val,Programme,Espace,Programme,Scène de type Programme
+vid0038_ord018_r0227,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord019_r0228,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord020_r0229,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord021_r0230,val,Programme,Famille,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord022_r0231,val,Plan de coupe,Famille,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord023_r0232,val,Programme,Conférence,Programme,Scène de type Programme
+vid0038_ord024_r0233,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord025_r0234,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord026_r0235,val,Plan de coupe,Famille,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord027_r0236,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord028_r0237,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord029_r0238,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord030_r0239,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0038_ord031_r0240,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord032_r0241,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord033_r0242,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord034_r0243,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord035_r0244,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord036_r0245,val,Plan de coupe,Famille,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord037_r0246,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord038_r0247,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord039_r0248,val,Programme,Famille,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord040_r0249,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord041_r0250,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord042_r0251,val,Plan de coupe,Famille,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord043_r0252,val,Programme,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord044_r0253,val,Plan de coupe,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord045_r0254,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord046_r0255,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord047_r0256,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord048_r0257,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord049_r0258,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord050_r0259,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord051_r0260,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord052_r0261,val,Programme,Programme,Programme,Scène de type Programme
+vid0038_ord053_r0262,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord054_r0263,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord055_r0264,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord056_r0265,val,Programme,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord057_r0266,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord058_r0267,val,Programme,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord059_r0268,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord060_r0269,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord061_r0270,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord062_r0271,val,Programme,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord063_r0272,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord064_r0273,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord065_r0274,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord066_r0275,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord067_r0276,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord068_r0277,val,Programme,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord069_r0278,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord070_r0279,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord071_r0280,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord072_r0281,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord073_r0282,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord074_r0283,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord075_r0284,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0038_ord076_r0285,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0039_ord001_r0286,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0039_ord002_r0287,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0039_ord003_r0288,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0039_ord004_r0289,train,Programme,Programme,Programme,Scène de type Programme
+vid0039_ord005_r0290,train,Programme,Conférence,Programme,Scène de type Programme
+vid0039_ord006_r0291,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0039_ord007_r0292,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0039_ord008_r0293,train,Programme,Programme,Programme,Scène de type Programme
+vid0039_ord009_r0294,train,Programme,Programme,Programme,Scène de type Programme
+vid0039_ord010_r0295,train,Plan de coupe,Entraînement,Plan de coupe,Scène de type Plan de coupe
+vid0039_ord011_r0296,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0039_ord012_r0297,train,Programme,Conférence,Programme,Scène de type Programme
+vid0039_ord013_r0298,train,Programme,Programme,Programme,Scène de type Programme
+vid0039_ord014_r0299,train,Programme,Conférence,Programme,Scène de type Programme
+vid0039_ord015_r0300,train,Programme,Programme,Programme,Scène de type Programme
+vid0040_ord001_r0301,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0040_ord002_r0302,val,Programme,Programme,Programme,Scène de type Programme
+vid0040_ord003_r0303,val,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0040_ord004_r0304,val,Programme,Conférence,Programme,Scène de type Programme
+vid0041_ord001_r0305,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0041_ord002_r0306,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0041_ord003_r0307,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0041_ord004_r0308,train,Programme,Conférence,Programme,Scène de type Programme
+vid0041_ord005_r0309,train,Programme,Programme,Programme,Scène de type Programme
+vid0041_ord006_r0310,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0041_ord007_r0311,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0041_ord008_r0312,train,Programme,Programme,Programme,Scène de type Programme
+vid0041_ord009_r0313,train,Programme,Conférence,Programme,Scène de type Programme
+vid0041_ord010_r0314,train,Programme,Conférence,Programme,Scène de type Programme
+vid0041_ord011_r0315,train,Programme,Programme,Programme,Scène de type Programme
+vid0042_ord001_r0316,train,Programme,Programme,Programme,Scène de type Programme
+vid0042_ord002_r0317,train,Programme,Programme,Programme,Scène de type Programme
+vid0042_ord003_r0318,train,Programme,Programme,Programme,Scène de type Programme
+vid0042_ord004_r0319,train,Programme,Programme,Programme,Scène de type Programme
+vid0042_ord005_r0320,train,Programme,Programme,Programme,Scène de type Programme
+vid0042_ord006_r0321,train,Programme,Programme,Programme,Scène de type Programme
+vid0042_ord007_r0322,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord001_r0323,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0043_ord002_r0324,train,Programme,Espace,Programme,Scène de type Programme
+vid0043_ord003_r0325,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0043_ord004_r0326,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0043_ord005_r0327,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord006_r0328,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord007_r0329,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord008_r0330,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord009_r0331,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord010_r0332,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord011_r0333,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord012_r0334,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord013_r0335,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord014_r0336,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord015_r0337,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord016_r0338,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord017_r0339,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord018_r0340,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord019_r0341,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0043_ord020_r0342,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord021_r0343,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord022_r0344,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord023_r0345,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord024_r0346,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord025_r0347,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord026_r0348,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord027_r0349,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord028_r0350,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord029_r0351,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord030_r0352,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord031_r0353,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord032_r0354,train,Programme,Programme,Programme,Scène de type Programme
+vid0043_ord033_r0355,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord001_r0356,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord002_r0357,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord003_r0358,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0045_ord004_r0359,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord005_r0360,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord006_r0361,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord007_r0362,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord008_r0363,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord009_r0364,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord010_r0365,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord011_r0366,train,Programme,Espace,Programme,Scène de type Programme
+vid0045_ord012_r0367,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord013_r0368,train,Programme,Espace,Programme,Scène de type Programme
+vid0045_ord014_r0369,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord015_r0370,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord016_r0371,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0045_ord017_r0372,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0045_ord018_r0373,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord019_r0374,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord020_r0375,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord021_r0376,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord022_r0377,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0045_ord023_r0378,train,Programme,Programme,Programme,Scène de type Programme
+vid0045_ord024_r0379,train,Programme,Espace,Programme,Scène de type Programme
+vid0056_ord001_r0380,test,Plan de coupe,Conférence,Programme,Scène de type Programme
+vid0056_ord002_r0381,test,Programme,Programme,Programme,Scène de type Programme
+vid0056_ord003_r0382,test,Programme,Programme,Programme,Scène de type Programme
+vid0056_ord004_r0383,test,Programme,Programme,Programme,Scène de type Programme
+vid0056_ord005_r0384,test,Programme,Conférence,Programme,Scène de type Programme
+vid0056_ord006_r0385,test,Programme,Programme,Programme,Scène de type Programme
+vid0056_ord007_r0386,test,Programme,Conférence,Programme,Scène de type Programme
+vid0056_ord008_r0387,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0056_ord009_r0388,test,Programme,Programme,Programme,Scène de type Programme
+vid0056_ord010_r0389,test,Programme,Programme,Programme,Scène de type Programme
+vid0056_ord011_r0390,test,Programme,Programme,Programme,Scène de type Programme
+vid0056_ord012_r0391,test,Programme,Programme,Programme,Scène de type Programme
+vid0056_ord013_r0392,test,Programme,Programme,Programme,Scène de type Programme
+vid0057_ord001_r0393,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0057_ord002_r0394,train,Programme,Espace,Programme,Scène de type Programme
+vid0057_ord003_r0395,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0057_ord004_r0396,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0058_ord001_r0397,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0058_ord002_r0398,val,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord001_r0399,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0059_ord002_r0400,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0059_ord003_r0401,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord004_r0402,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord005_r0403,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord006_r0404,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord007_r0405,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord008_r0406,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord009_r0407,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord010_r0408,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord011_r0409,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord012_r0410,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord013_r0411,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord014_r0412,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord015_r0413,train,Programme,Conférence,Programme,Scène de type Programme
+vid0059_ord016_r0414,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0059_ord017_r0415,train,Programme,Programme,Programme,Scène de type Programme
+vid0059_ord018_r0416,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0059_ord019_r0417,train,Programme,Programme,Programme,Scène de type Programme
+vid0060_ord001_r0418,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0060_ord002_r0419,val,Programme,Programme,Programme,Scène de type Programme
+vid0061_ord001_r0420,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0061_ord002_r0421,test,Programme,Programme,Programme,Scène de type Programme
+vid0062_ord001_r0422,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0062_ord002_r0423,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0062_ord003_r0424,train,Programme,Programme,Programme,Scène de type Programme
+vid0073_ord001_r0425,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0073_ord002_r0426,test,Programme,Espace,Programme,Scène de type Programme
+vid0074_ord001_r0427,val,Conférence,Espace,Programme,Scène de type Programme
+vid0076_ord001_r0428,train,Programme,Espace,Programme,Scène de type Programme
+vid0076_ord002_r0429,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0076_ord003_r0430,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0076_ord004_r0431,train,Programme,Espace,Programme,Scène de type Programme
+vid0076_ord005_r0432,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0076_ord006_r0433,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0076_ord007_r0434,train,Programme,Espace,Programme,Scène de type Programme
+vid0076_ord008_r0435,train,Programme,Programme,Programme,Scène de type Programme
+vid0076_ord009_r0436,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0076_ord010_r0437,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0076_ord011_r0438,train,Programme,Espace,Programme,Scène de type Programme
+vid0077_ord001_r0439,train,Espace,Espace,Programme,Scène de type Programme
+vid0077_ord002_r0440,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0077_ord003_r0441,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0077_ord004_r0442,train,Programme,Programme,Programme,Scène de type Programme
+vid0077_ord005_r0443,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0077_ord006_r0444,train,Conférence,Programme,Programme,Scène de type Programme
+vid0077_ord007_r0445,train,Conférence,Programme,Programme,Scène de type Programme
+vid0077_ord008_r0446,train,Conférence,Programme,Programme,Scène de type Programme
+vid0077_ord009_r0447,train,Conférence,Conférence,Programme,Scène de type Programme
+vid0077_ord010_r0448,train,Conférence,Programme,Programme,Scène de type Programme
+vid0077_ord011_r0449,train,Conférence,Programme,Programme,Scène de type Programme
+vid0078_ord001_r0450,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0078_ord002_r0451,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord001_r0452,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0080_ord002_r0453,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord003_r0454,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord004_r0455,train,Programme,Espace,Programme,Scène de type Programme
+vid0080_ord005_r0456,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord006_r0457,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord007_r0458,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord008_r0459,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord009_r0460,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord010_r0461,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord011_r0462,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord012_r0463,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord013_r0464,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord014_r0465,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord015_r0466,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord016_r0467,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord017_r0468,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord018_r0469,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord019_r0470,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord020_r0471,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord021_r0472,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0080_ord022_r0473,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord023_r0474,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord024_r0475,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord025_r0476,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord026_r0477,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord027_r0478,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord028_r0479,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord029_r0480,train,Programme,Programme,Programme,Scène de type Programme
+vid0080_ord030_r0481,train,Programme,Programme,Programme,Scène de type Programme
+vid0081_ord001_r0482,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0081_ord002_r0483,train,Programme,Espace,Programme,Scène de type Programme
+vid0081_ord003_r0484,train,Programme,Espace,Programme,Scène de type Programme
+vid0081_ord004_r0485,train,Programme,Programme,Programme,Scène de type Programme
+vid0081_ord005_r0486,train,Programme,Espace,Programme,Scène de type Programme
+vid0081_ord006_r0487,train,Programme,Espace,Programme,Scène de type Programme
+vid0081_ord007_r0488,train,Programme,Espace,Programme,Scène de type Programme
+vid0081_ord008_r0489,train,Programme,Programme,Programme,Scène de type Programme
+vid0081_ord009_r0490,train,Programme,Programme,Programme,Scène de type Programme
+vid0081_ord010_r0491,train,Programme,Espace,Programme,Scène de type Programme
+vid0081_ord011_r0492,train,Programme,Espace,Programme,Scène de type Programme
+vid0082_ord001_r0493,val,Plan de coupe,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0082_ord002_r0494,val,Programme,Espace,Programme,Scène de type Programme
+vid0083_ord001_r0495,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0083_ord002_r0496,train,Programme,Espace,Programme,Scène de type Programme
+vid0085_ord001_r0497,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0085_ord002_r0498,train,Programme,Conférence,Programme,Scène de type Programme
+vid0085_ord003_r0499,train,Programme,Espace,Programme,Scène de type Programme
+vid0085_ord004_r0500,train,Programme,Programme,Programme,Scène de type Programme
+vid0085_ord005_r0501,train,Programme,Programme,Programme,Scène de type Programme
+vid0085_ord006_r0502,train,Programme,Conférence,Programme,Scène de type Programme
+vid0086_ord001_r0503,test,Programme,Programme,Programme,Scène de type Programme
+vid0087_ord001_r0504,train,Programme,Programme,Programme,Scène de type Programme
+vid0087_ord002_r0505,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0087_ord003_r0506,train,Programme,Programme,Programme,Scène de type Programme
+vid0087_ord004_r0507,train,Programme,Programme,Programme,Scène de type Programme
+vid0087_ord005_r0508,train,Programme,Programme,Programme,Scène de type Programme
+vid0087_ord006_r0509,train,Programme,Programme,Programme,Scène de type Programme
+vid0087_ord007_r0510,train,Programme,Conférence,Programme,Scène de type Programme
+vid0087_ord008_r0511,train,Programme,Conférence,Programme,Scène de type Programme
+vid0087_ord009_r0512,train,Programme,Programme,Programme,Scène de type Programme
+vid0087_ord010_r0513,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0088_ord001_r0514,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0088_ord002_r0515,test,Conférence,Espace,Programme,Scène de type Programme
+vid0089_ord001_r0516,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0089_ord002_r0517,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord003_r0518,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord004_r0519,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord005_r0520,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord006_r0521,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord007_r0522,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord008_r0523,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord009_r0524,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord010_r0525,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord011_r0526,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord012_r0527,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord013_r0528,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord014_r0529,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord015_r0530,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord016_r0531,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord017_r0532,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord018_r0533,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord019_r0534,train,Programme,Programme,Conférence,Scène de type Conférence
+vid0089_ord020_r0535,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord021_r0536,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord022_r0537,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord023_r0538,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord024_r0539,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord025_r0540,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord026_r0541,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord027_r0542,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord028_r0543,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord029_r0544,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord030_r0545,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord031_r0546,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord032_r0547,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord033_r0548,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord034_r0549,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord035_r0550,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord036_r0551,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord037_r0552,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord038_r0553,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0089_ord039_r0554,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord040_r0555,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord041_r0556,train,Programme,Conférence,Conférence,Scène de type Conférence
+vid0089_ord042_r0557,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord043_r0558,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0089_ord044_r0559,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord045_r0560,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord046_r0561,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord047_r0562,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord048_r0563,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord049_r0564,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord050_r0565,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord051_r0566,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord052_r0567,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord053_r0568,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord054_r0569,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord055_r0570,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord056_r0571,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord057_r0572,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0089_ord058_r0573,train,Plan de coupe,Conférence,Programme,Scène de type Programme
+vid0089_ord059_r0574,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord060_r0575,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord061_r0576,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord062_r0577,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord063_r0578,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord064_r0579,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord065_r0580,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord066_r0581,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0089_ord067_r0582,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord068_r0583,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord069_r0584,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord070_r0585,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0089_ord071_r0586,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord072_r0587,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord073_r0588,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord074_r0589,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord075_r0590,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord076_r0591,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord077_r0592,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord078_r0593,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord079_r0594,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0089_ord080_r0595,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord081_r0596,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord082_r0597,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord083_r0598,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord084_r0599,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord085_r0600,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord086_r0601,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord087_r0602,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord088_r0603,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0089_ord089_r0604,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0089_ord090_r0605,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord091_r0606,train,Programme,Programme,Programme,Scène de type Programme
+vid0089_ord092_r0607,train,Programme,Conférence,Programme,Scène de type Programme
+vid0089_ord093_r0608,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0090_ord001_r0609,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord002_r0610,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0090_ord003_r0611,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord004_r0612,train,Programme,Programme,Programme,Scène de type Programme
+vid0090_ord005_r0613,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord006_r0614,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0090_ord007_r0615,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord008_r0616,train,Programme,Conférence,Programme,Scène de type Programme
+vid0090_ord009_r0617,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord010_r0618,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0090_ord011_r0619,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord012_r0620,train,Programme,Programme,Programme,Scène de type Programme
+vid0090_ord013_r0621,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord014_r0622,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0090_ord015_r0623,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord016_r0624,train,Programme,Programme,Programme,Scène de type Programme
+vid0090_ord017_r0625,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0090_ord018_r0626,train,Programme,Conférence,Programme,Scène de type Programme
+vid0091_ord001_r0627,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0091_ord002_r0628,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0091_ord003_r0629,train,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0091_ord004_r0630,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord005_r0631,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord006_r0632,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord007_r0633,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0091_ord008_r0634,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord009_r0635,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0091_ord010_r0636,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0091_ord011_r0637,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord012_r0638,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord013_r0639,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord014_r0640,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord015_r0641,train,Programme,Programme,Conférence,Scène de type Conférence
+vid0091_ord016_r0642,train,Programme,Programme,Conférence,Scène de type Conférence
+vid0091_ord017_r0643,train,Programme,Conférence,Programme,Scène de type Programme
+vid0091_ord018_r0644,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0091_ord019_r0645,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord020_r0646,train,Programme,Conférence,Programme,Scène de type Programme
+vid0091_ord021_r0647,train,Programme,Conférence,Programme,Scène de type Programme
+vid0091_ord022_r0648,train,Programme,Conférence,Programme,Scène de type Programme
+vid0091_ord023_r0649,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord024_r0650,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord025_r0651,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord026_r0652,train,Programme,Conférence,Conférence,Scène de type Conférence
+vid0091_ord027_r0653,train,Programme,Conférence,Conférence,Scène de type Conférence
+vid0091_ord028_r0654,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0091_ord029_r0655,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0091_ord030_r0656,train,Programme,Conférence,Conférence,Scène de type Conférence
+vid0091_ord031_r0657,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord032_r0658,train,Programme,Programme,Conférence,Scène de type Conférence
+vid0091_ord033_r0659,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord034_r0660,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord035_r0661,train,Programme,Conférence,Programme,Scène de type Programme
+vid0091_ord036_r0662,train,Programme,Programme,Conférence,Scène de type Conférence
+vid0091_ord037_r0663,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord038_r0664,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord039_r0665,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord040_r0666,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0091_ord041_r0667,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord042_r0668,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord043_r0669,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord044_r0670,train,Programme,Programme,Programme,Scène de type Programme
+vid0091_ord045_r0671,train,Programme,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0093_ord001_r0672,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0093_ord002_r0673,train,Programme,Espace,Programme,Scène de type Programme
+vid0094_ord001_r0674,test,Plan de coupe,Plan de coupe,Conférence,Scène de type Conférence
+vid0094_ord002_r0675,test,Programme,Programme,Programme,Scène de type Programme
+vid0094_ord003_r0676,test,Programme,Programme,Programme,Scène de type Programme
+vid0096_ord001_r0677,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0096_ord002_r0678,train,Entraînement,Espace,Programme,Scène de type Programme
+vid0125_ord001_r0679,val,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0125_ord002_r0680,val,Programme,Programme,Programme,Scène de type Programme
+vid0125_ord003_r0681,val,Plan de coupe,Conférence,Programme,Scène de type Programme
+vid0125_ord004_r0682,val,Conférence,Programme,Programme,Scène de type Programme
+vid0125_ord005_r0683,val,Conférence,Programme,Programme,Scène de type Programme
+vid0125_ord006_r0684,val,Conférence,Programme,Programme,Scène de type Programme
+vid0125_ord007_r0685,val,Conférence,Programme,Programme,Scène de type Programme
+vid0125_ord008_r0686,val,Conférence,Programme,Programme,Scène de type Programme
+vid0125_ord009_r0687,val,Conférence,Programme,Programme,Scène de type Programme
+vid0125_ord010_r0688,val,Conférence,Programme,Programme,Scène de type Programme
+vid0125_ord011_r0689,val,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0125_ord012_r0690,val,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0125_ord013_r0691,val,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0125_ord014_r0692,val,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0125_ord015_r0693,val,Conférence,Espace,Programme,Scène de type Programme
+vid0128_ord001_r0694,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0128_ord002_r0695,test,Programme,Programme,Programme,Scène de type Programme
+vid0128_ord003_r0696,test,Programme,Espace,Programme,Scène de type Programme
+vid0128_ord004_r0697,test,Programme,Programme,Programme,Scène de type Programme
+vid0130_ord001_r0698,train,Interview,Espace,Programme,Scène de type Programme
+vid0130_ord002_r0699,train,Interview,Programme,Programme,Scène de type Programme
+vid0131_ord001_r0700,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0131_ord002_r0701,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord003_r0702,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord004_r0703,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord005_r0704,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord006_r0705,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord007_r0706,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord008_r0707,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord009_r0708,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord010_r0709,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord011_r0710,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord012_r0711,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord013_r0712,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord014_r0713,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord015_r0714,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord016_r0715,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord017_r0716,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord018_r0717,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord019_r0718,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord020_r0719,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord021_r0720,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord022_r0721,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord023_r0722,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord024_r0723,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord025_r0724,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord026_r0725,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord027_r0726,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord028_r0727,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord029_r0728,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord030_r0729,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord031_r0730,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord032_r0731,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord033_r0732,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord034_r0733,train,Conférence,Plan de coupe,Programme,Scène de type Programme
+vid0131_ord035_r0734,train,Conférence,Programme,Programme,Scène de type Programme
+vid0131_ord036_r0735,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0131_ord037_r0736,train,Programme,Espace,Programme,Scène de type Programme
+vid0132_ord001_r0737,train,Plan de coupe,Famille,Programme,Scène de type Programme
+vid0132_ord002_r0738,train,Plan de coupe,Famille,Programme,Scène de type Programme
+vid0132_ord003_r0739,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0132_ord004_r0740,train,Plan de coupe,Famille,Programme,Scène de type Programme
+vid0133_ord001_r0741,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0133_ord002_r0742,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0133_ord003_r0743,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0133_ord004_r0744,train,Programme,Programme,Programme,Scène de type Programme
+vid0133_ord005_r0745,train,Programme,Programme,Programme,Scène de type Programme
+vid0133_ord006_r0746,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0134_ord001_r0747,train,Programme,Espace,Programme,Scène de type Programme
+vid0134_ord002_r0748,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0134_ord003_r0749,train,Programme,Programme,Programme,Scène de type Programme
+vid0134_ord004_r0750,train,Programme,Programme,Programme,Scène de type Programme
+vid0134_ord005_r0751,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0134_ord006_r0752,train,Programme,Programme,Programme,Scène de type Programme
+vid0134_ord007_r0753,train,Programme,Programme,Programme,Scène de type Programme
+vid0134_ord008_r0754,train,Programme,Programme,Programme,Scène de type Programme
+vid0134_ord009_r0755,train,Programme,Programme,Programme,Scène de type Programme
+vid0134_ord010_r0756,train,Programme,Entraînement,Programme,Scène de type Programme
+vid0134_ord011_r0757,train,Programme,Conférence,Programme,Scène de type Programme
+vid0134_ord012_r0758,train,Programme,Conférence,Programme,Scène de type Programme
+vid0134_ord013_r0759,train,Programme,Conférence,Programme,Scène de type Programme
+vid0134_ord014_r0760,train,Programme,Conférence,Programme,Scène de type Programme
+vid0134_ord015_r0761,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord001_r0762,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0135_ord002_r0763,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0135_ord003_r0764,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0135_ord004_r0765,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord005_r0766,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord006_r0767,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord007_r0768,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord008_r0769,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord009_r0770,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord010_r0771,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord011_r0772,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord012_r0773,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord013_r0774,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord014_r0775,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord015_r0776,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord016_r0777,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord017_r0778,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0135_ord018_r0779,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord019_r0780,train,Programme,Programme,Programme,Scène de type Programme
+vid0135_ord020_r0781,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord001_r0782,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0136_ord002_r0783,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0136_ord003_r0784,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0136_ord004_r0785,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord005_r0786,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord006_r0787,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord007_r0788,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord008_r0789,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord009_r0790,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0136_ord010_r0791,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0136_ord011_r0792,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord012_r0793,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord013_r0794,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord014_r0795,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0136_ord015_r0796,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0136_ord016_r0797,train,Programme,Programme,Programme,Scène de type Programme
+vid0136_ord017_r0798,train,Programme,Programme,Programme,Scène de type Programme
+vid0137_ord001_r0799,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0137_ord002_r0800,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0137_ord003_r0801,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0137_ord004_r0802,test,Programme,Programme,Programme,Scène de type Programme
+vid0137_ord005_r0803,test,Programme,Conférence,Programme,Scène de type Programme
+vid0137_ord006_r0804,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0137_ord007_r0805,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0137_ord008_r0806,test,Programme,Conférence,Programme,Scène de type Programme
+vid0137_ord009_r0807,test,Programme,Programme,Programme,Scène de type Programme
+vid0137_ord010_r0808,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0137_ord011_r0809,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0137_ord012_r0810,test,Programme,Entraînement,Programme,Scène de type Programme
+vid0137_ord013_r0811,test,Programme,Programme,Programme,Scène de type Programme
+vid0137_ord014_r0812,test,Programme,Programme,Programme,Scène de type Programme
+vid0137_ord015_r0813,test,Programme,Programme,Programme,Scène de type Programme
+vid0138_ord001_r0814,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0138_ord002_r0815,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0138_ord003_r0816,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0138_ord004_r0817,train,Programme,Programme,Programme,Scène de type Programme
+vid0138_ord005_r0818,train,Programme,Programme,Programme,Scène de type Programme
+vid0138_ord006_r0819,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0138_ord007_r0820,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0138_ord008_r0821,train,Programme,Programme,Programme,Scène de type Programme
+vid0138_ord009_r0822,train,Programme,Programme,Programme,Scène de type Programme
+vid0138_ord010_r0823,train,Programme,Conférence,Programme,Scène de type Programme
+vid0138_ord011_r0824,train,Programme,Conférence,Programme,Scène de type Programme
+vid0139_ord001_r0825,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0139_ord002_r0826,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0139_ord003_r0827,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0139_ord004_r0828,train,Programme,Conférence,Programme,Scène de type Programme
+vid0139_ord005_r0829,train,Programme,Programme,Programme,Scène de type Programme
+vid0139_ord006_r0830,train,Programme,Programme,Programme,Scène de type Programme
+vid0139_ord007_r0831,train,Programme,Programme,Programme,Scène de type Programme
+vid0139_ord008_r0832,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0139_ord009_r0833,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0139_ord010_r0834,train,Programme,Conférence,Programme,Scène de type Programme
+vid0140_ord001_r0835,val,Entraînement,Entraînement,Programme,Scène de type Programme
+vid0141_ord001_r0836,train,Famille,Espace,Programme,Scène de type Programme
+vid0142_ord001_r0837,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0142_ord002_r0838,train,Entraînement,Entraînement,Programme,Scène de type Programme
+vid0143_ord001_r0839,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0143_ord002_r0840,test,Entraînement,Entraînement,Programme,Scène de type Programme
+vid0144_ord001_r0841,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0144_ord002_r0842,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0144_ord003_r0843,train,Espace,Programme,Programme,Scène de type Programme
+vid0144_ord004_r0844,train,Espace,Programme,Programme,Scène de type Programme
+vid0145_ord001_r0845,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0145_ord002_r0846,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0145_ord003_r0847,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0145_ord004_r0848,train,Programme,Conférence,Programme,Scène de type Programme
+vid0145_ord005_r0849,train,Programme,Programme,Programme,Scène de type Programme
+vid0145_ord006_r0850,train,Programme,Programme,Programme,Scène de type Programme
+vid0145_ord007_r0851,train,Programme,Programme,Programme,Scène de type Programme
+vid0145_ord008_r0852,train,Programme,Programme,Programme,Scène de type Programme
+vid0145_ord009_r0853,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0145_ord010_r0854,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0145_ord011_r0855,train,Programme,Conférence,Programme,Scène de type Programme
+vid0145_ord012_r0856,train,Programme,Programme,Programme,Scène de type Programme
+vid0145_ord013_r0857,train,Programme,Programme,Programme,Scène de type Programme
+vid0145_ord014_r0858,train,Plan de coupe,Conférence,Plan de coupe,Scène de type Plan de coupe
+vid0145_ord015_r0859,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0145_ord016_r0860,train,Programme,Programme,Programme,Scène de type Programme
+vid0145_ord017_r0861,train,Programme,Programme,Programme,Scène de type Programme
+vid0146_ord001_r0862,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0146_ord002_r0863,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0146_ord003_r0864,train,Programme,Conférence,Programme,Scène de type Programme
+vid0146_ord004_r0865,train,Programme,Programme,Programme,Scène de type Programme
+vid0146_ord005_r0866,train,Programme,Programme,Programme,Scène de type Programme
+vid0146_ord006_r0867,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0146_ord007_r0868,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0147_ord001_r0869,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0147_ord002_r0870,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0147_ord003_r0871,test,Programme,Programme,Programme,Scène de type Programme
+vid0147_ord004_r0872,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0147_ord005_r0873,test,Programme,Conférence,Programme,Scène de type Programme
+vid0147_ord006_r0874,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0147_ord007_r0875,test,Programme,Programme,Programme,Scène de type Programme
+vid0147_ord008_r0876,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0147_ord009_r0877,test,Programme,Programme,Programme,Scène de type Programme
+vid0147_ord010_r0878,test,Programme,Conférence,Programme,Scène de type Programme
+vid0147_ord011_r0879,test,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0147_ord012_r0880,test,Programme,Programme,Programme,Scène de type Programme
+vid0147_ord013_r0881,test,Programme,Conférence,Programme,Scène de type Programme
+vid0147_ord014_r0882,test,Programme,Programme,Programme,Scène de type Programme
+vid0149_ord001_r0883,train,Programme,Programme,Programme,Scène de type Programme
+vid0150_ord001_r0884,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0150_ord002_r0885,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0150_ord003_r0886,train,Programme,Programme,Programme,Scène de type Programme
+vid0150_ord004_r0887,train,Programme,Programme,Programme,Scène de type Programme
+vid0150_ord005_r0888,train,Programme,Conférence,Programme,Scène de type Programme
+vid0150_ord006_r0889,train,Programme,Programme,Programme,Scène de type Programme
+vid0151_ord001_r0890,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0151_ord002_r0891,train,Programme,Espace,Programme,Scène de type Programme
+vid0152_ord001_r0892,train,Entraînement,Entraînement,Entraînement,Scène de type Entraînement
+vid0190_ord001_r0893,test,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0190_ord002_r0894,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord003_r0895,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord004_r0896,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord005_r0897,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord006_r0898,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord007_r0899,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord008_r0900,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord009_r0901,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord010_r0902,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0190_ord011_r0903,test,Programme,Programme,Programme,Scène de type Programme
+vid0190_ord012_r0904,test,Programme,Programme,Programme,Scène de type Programme
+vid0230_ord001_r0905,train,Famille,Espace,Programme,Scène de type Programme
+vid0231_ord001_r0906,train,Programme,Programme,Programme,Scène de type Programme
+vid0232_ord001_r0907,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0232_ord002_r0908,val,Programme,Programme,Programme,Scène de type Programme
+vid0232_ord003_r0909,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0232_ord004_r0910,val,Programme,Programme,Programme,Scène de type Programme
+vid0232_ord005_r0911,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0232_ord006_r0912,val,Programme,Programme,Programme,Scène de type Programme
+vid0232_ord007_r0913,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0232_ord008_r0914,val,Programme,Espace,Espace,Scène de type Espace
+vid0232_ord009_r0915,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0232_ord010_r0916,val,Programme,Espace,Espace,Scène de type Espace
+vid0232_ord011_r0917,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0233_ord001_r0918,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0233_ord002_r0919,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0233_ord003_r0920,test,Programme,Programme,Programme,Scène de type Programme
+vid0233_ord004_r0921,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0233_ord005_r0922,test,Programme,Espace,Programme,Scène de type Programme
+vid0233_ord006_r0923,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0233_ord007_r0924,test,Programme,Espace,Programme,Scène de type Programme
+vid0233_ord008_r0925,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0233_ord009_r0926,test,Programme,Programme,Programme,Scène de type Programme
+vid0233_ord010_r0927,test,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord001_r0928,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0234_ord002_r0929,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0234_ord003_r0930,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord004_r0931,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord005_r0932,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord006_r0933,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord007_r0934,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord008_r0935,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord009_r0936,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord010_r0937,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord011_r0938,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord012_r0939,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord013_r0940,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord014_r0941,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord015_r0942,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord016_r0943,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord017_r0944,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord018_r0945,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord019_r0946,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0234_ord020_r0947,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord021_r0948,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord022_r0949,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord023_r0950,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord024_r0951,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord025_r0952,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord026_r0953,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord027_r0954,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord028_r0955,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord029_r0956,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord030_r0957,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord031_r0958,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord032_r0959,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord033_r0960,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0234_ord034_r0961,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord035_r0962,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord036_r0963,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord037_r0964,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord038_r0965,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord039_r0966,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord040_r0967,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord041_r0968,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0234_ord042_r0969,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord043_r0970,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord044_r0971,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord045_r0972,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0234_ord046_r0973,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord047_r0974,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord048_r0975,train,Programme,Programme,Programme,Scène de type Programme
+vid0234_ord049_r0976,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord050_r0977,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord051_r0978,train,Programme,Conférence,Programme,Scène de type Programme
+vid0234_ord052_r0979,train,Programme,Programme,Programme,Scène de type Programme
+vid0235_ord001_r0980,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0235_ord002_r0981,train,Espace,Espace,Programme,Scène de type Programme
+vid0235_ord003_r0982,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0235_ord004_r0983,train,Espace,Espace,Programme,Scène de type Programme
+vid0235_ord005_r0984,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0235_ord006_r0985,train,Espace,Programme,Programme,Scène de type Programme
+vid0236_ord001_r0986,train,Programme,Programme,Programme,Scène de type Programme
+vid0236_ord001_r0987,train,Programme,Programme,Programme,Scène de type Programme
+vid0237_ord001_r0988,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0237_ord002_r0989,train,Programme,Programme,Programme,Scène de type Programme
+vid0238_ord001_r0990,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0238_ord002_r0991,train,Espace,Entraînement,Programme,Scène de type Programme
+vid0243_ord001_r0992,train,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0243_ord002_r0993,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0243_ord003_r0994,train,Programme,Programme,Programme,Scène de type Programme
+vid0243_ord004_r0995,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0243_ord005_r0996,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0243_ord006_r0997,train,Programme,Programme,Programme,Scène de type Programme
+vid0243_ord007_r0998,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0243_ord008_r0999,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0243_ord009_r1000,train,Programme,Programme,Programme,Scène de type Programme
+vid0243_ord010_r1001,train,Plan de coupe,Espace,Plan de coupe,Scène de type Plan de coupe
+vid0243_ord011_r1002,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0243_ord012_r1003,train,Programme,Programme,Programme,Scène de type Programme
+vid0243_ord013_r1004,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0245_ord001_r1005,train,Programme,Programme,Programme,Scène de type Programme
+vid0246_ord001_r1006,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0246_ord002_r1007,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0246_ord003_r1008,train,Programme,Programme,Programme,Scène de type Programme
+vid0246_ord004_r1009,train,Programme,Programme,Programme,Scène de type Programme
+vid0247_ord001_r1010,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0247_ord002_r1011,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord003_r1012,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord004_r1013,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord005_r1014,train,Conférence,Espace,Programme,Scène de type Programme
+vid0247_ord006_r1015,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord007_r1016,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord008_r1017,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord009_r1018,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord010_r1019,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord011_r1020,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord012_r1021,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord013_r1022,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord014_r1023,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord015_r1024,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord016_r1025,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord017_r1026,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord018_r1027,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord019_r1028,train,Conférence,Famille,Programme,Scène de type Programme
+vid0247_ord020_r1029,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord021_r1030,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord022_r1031,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord023_r1032,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord024_r1033,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord025_r1034,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord026_r1035,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord027_r1036,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord028_r1037,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord029_r1038,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord030_r1039,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord031_r1040,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord032_r1041,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord033_r1042,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord034_r1043,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord035_r1044,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord036_r1045,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord037_r1046,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord038_r1047,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord039_r1048,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord040_r1049,train,Conférence,Espace,Programme,Scène de type Programme
+vid0247_ord041_r1050,train,Conférence,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0247_ord042_r1051,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord043_r1052,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord044_r1053,train,Conférence,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0247_ord045_r1054,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord046_r1055,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord047_r1056,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord048_r1057,train,Conférence,Espace,Programme,Scène de type Programme
+vid0247_ord049_r1058,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord050_r1059,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord051_r1060,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord052_r1061,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord053_r1062,train,Conférence,Conférence,Programme,Scène de type Programme
+vid0247_ord054_r1063,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord055_r1064,train,Conférence,Conférence,Programme,Scène de type Programme
+vid0247_ord056_r1065,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord057_r1066,train,Conférence,Espace,Programme,Scène de type Programme
+vid0247_ord058_r1067,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord059_r1068,train,Conférence,Espace,Programme,Scène de type Programme
+vid0247_ord060_r1069,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord061_r1070,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord062_r1071,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord063_r1072,train,Conférence,Espace,Programme,Scène de type Programme
+vid0247_ord064_r1073,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord065_r1074,train,Conférence,Espace,Programme,Scène de type Programme
+vid0247_ord066_r1075,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord067_r1076,train,Conférence,Programme,Programme,Scène de type Programme
+vid0247_ord068_r1077,train,Conférence,Famille,Programme,Scène de type Programme
+vid0247_ord069_r1078,train,Conférence,Espace,Programme,Scène de type Programme
+vid0248_ord001_r1079,test,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0248_ord002_r1080,test,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0250_ord001_r1081,train,Espace,Programme,Programme,Scène de type Programme
+vid0250_ord002_r1082,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0250_ord003_r1083,train,Espace,Espace,Programme,Scène de type Programme
+vid0251_ord001_r1084,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0251_ord002_r1085,test,Plan de coupe,Espace,Programme,Scène de type Programme
+vid0251_ord003_r1086,test,Plan de coupe,Espace,Programme,Scène de type Programme
+vid0252_ord001_r1087,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0252_ord002_r1088,train,Programme,Programme,Programme,Scène de type Programme
+vid0253_ord001_r1089,test,Programme,Programme,Programme,Scène de type Programme
+vid0255_ord001_r1090,train,Espace,Espace,Programme,Scène de type Programme
+vid0256_ord001_r1091,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0256_ord002_r1092,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0256_ord003_r1093,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0256_ord004_r1094,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0256_ord005_r1095,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0256_ord006_r1096,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0256_ord007_r1097,train,Entraînement,Programme,Programme,Scène de type Programme
+vid0258_ord001_r1098,train,Espace,Espace,Programme,Scène de type Programme
+vid0259_ord001_r1099,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0259_ord002_r1100,test,Programme,Espace,Programme,Scène de type Programme
+vid0259_ord003_r1101,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0259_ord004_r1102,test,Plan de coupe,Espace,Programme,Scène de type Programme
+vid0261_ord001_r1103,val,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0261_ord002_r1104,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord003_r1105,val,Conférence,Conférence,Programme,Scène de type Programme
+vid0261_ord004_r1106,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord005_r1107,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord006_r1108,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord007_r1109,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord008_r1110,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord009_r1111,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord010_r1112,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord011_r1113,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord012_r1114,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord013_r1115,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord014_r1116,val,Conférence,Programme,Programme,Scène de type Programme
+vid0261_ord015_r1117,val,Plan de coupe,Programme,Programme,Scène de type Programme
+vid0261_ord016_r1118,val,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0261_ord017_r1119,val,Programme,Programme,Programme,Scène de type Programme
+vid0262_ord001_r1120,test,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0262_ord002_r1121,test,Programme,Programme,Programme,Scène de type Programme
+vid0262_ord003_r1122,test,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0262_ord004_r1123,test,Programme,Programme,Programme,Scène de type Programme
+vid0262_ord005_r1124,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0262_ord006_r1125,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0262_ord007_r1126,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0262_ord008_r1127,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0262_ord009_r1128,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0262_ord010_r1129,test,Programme,Programme,Programme,Scène de type Programme
+vid0262_ord011_r1130,test,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0262_ord012_r1131,test,Programme,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0263_ord001_r1132,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0263_ord002_r1133,train,Plan de coupe,Conférence,Plan de coupe,Scène de type Plan de coupe
+vid0263_ord003_r1134,train,Plan de coupe,Plan de coupe,Programme,Scène de type Programme
+vid0263_ord004_r1135,train,Programme,Programme,Programme,Scène de type Programme
+vid0263_ord005_r1136,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0264_ord001_r1137,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0264_ord002_r1138,train,Conférence,Entraînement,Programme,Scène de type Programme
+vid0264_ord003_r1139,train,Conférence,Programme,Programme,Scène de type Programme
+vid0264_ord004_r1140,train,Conférence,Entraînement,Programme,Scène de type Programme
+vid0264_ord005_r1141,train,Conférence,Entraînement,Programme,Scène de type Programme
+vid0264_ord006_r1142,train,Conférence,Entraînement,Programme,Scène de type Programme
+vid0554_ord001_r1143,train,Conférence,Conférence,Programme,Scène de type Programme
+vid0554_ord002_r1144,train,Programme,Programme,Programme,Scène de type Programme
+vid0554_ord003_r1145,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0554_ord004_r1146,train,Programme,Conférence,Programme,Scène de type Programme
+vid0554_ord005_r1147,train,Programme,Programme,Programme,Scène de type Programme
+vid0554_ord006_r1148,train,Programme,Plan de coupe,Programme,Scène de type Programme
+vid0554_ord007_r1149,train,Espace,Conférence,Programme,Scène de type Programme
+vid0554_ord008_r1150,train,Espace,Conférence,Programme,Scène de type Programme
+vid0554_ord009_r1151,train,Espace,Programme,Programme,Scène de type Programme
+vid0554_ord010_r1152,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0554_ord011_r1153,train,Espace,Conférence,Programme,Scène de type Programme
+vid0554_ord012_r1154,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0554_ord013_r1155,train,Espace,Programme,Programme,Scène de type Programme
+vid0554_ord014_r1156,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0554_ord015_r1157,train,Espace,Programme,Programme,Scène de type Programme
+vid0554_ord016_r1158,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0554_ord017_r1159,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0554_ord018_r1160,train,Plan de coupe,Plan de coupe,Plan de coupe,Scène de type Plan de coupe
+vid0554_ord019_r1161,train,Espace,Programme,Programme,Scène de type Programme
+vid0554_ord020_r1162,train,Programme,Conférence,Programme,Scène de type Programme
+vid0571_ord001_r1163,train,Plan de coupe,Programme,Plan de coupe,Scène de type Plan de coupe
+vid0571_ord002_r1164,train,Entraînement,Entraînement,Programme,Scène de type Programme

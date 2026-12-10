@@ -1,0 +1,20 @@
+
+--- logreg — TEST (103 scènes) ---
+  Accuracy             : 0.689
+                         macro    pondéré
+  Precision            : 0.434    0.851
+  Recall               : 0.485    0.689
+  F1-score             : 0.437    0.753
+
+  Détail par catégorie (support = nombre de scènes) :
+               precision    recall  f1-score   support
+
+   Conférence      0.000     0.000     0.000         1
+ Entraînement      0.500     1.000     0.667         1
+       Espace      0.000     0.000     0.000         0
+Plan de coupe      0.737     0.778     0.757        36
+    Programme      0.933     0.646     0.764        65
+
+     accuracy                          0.689       103
+    macro avg      0.434     0.485     0.437       103
+ weighted avg      0.851     0.689     0.753       103

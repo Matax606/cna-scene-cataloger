@@ -1,0 +1,95 @@
+{
+  "tags": [
+    "générique",
+    "mire / décompte / logo",
+    "interview",
+    "conférence / prise de parole",
+    "duplex / direct",
+    "rapport / résumé de mission",
+    "reportage / documentaire",
+    "émission TV / plateau",
+    "image de synthèse / animation",
+    "entraînement",
+    "prises de vue d'activité",
+    "intérieur de la navette",
+    "espace / orbite",
+    "extérieur : base, aérodrome, ciel",
+    "navette spatiale",
+    "décollage / atterrissage",
+    "satellite / sonde",
+    "télescope Hubble",
+    "astronomie",
+    "astronautes",
+    "combinaison spatiale",
+    "scientifiques / techniciens",
+    "avions"
+  ],
+  "families": {
+    "générique": "type",
+    "mire / décompte / logo": "type",
+    "interview": "type",
+    "conférence / prise de parole": "type",
+    "duplex / direct": "type",
+    "rapport / résumé de mission": "type",
+    "reportage / documentaire": "type",
+    "émission TV / plateau": "type",
+    "image de synthèse / animation": "type",
+    "entraînement": "type",
+    "prises de vue d'activité": "type",
+    "intérieur de la navette": "lieu",
+    "espace / orbite": "lieu",
+    "extérieur : base, aérodrome, ciel": "lieu",
+    "navette spatiale": "contenu",
+    "décollage / atterrissage": "contenu",
+    "satellite / sonde": "contenu",
+    "télescope Hubble": "contenu",
+    "astronomie": "contenu",
+    "astronautes": "contenu",
+    "combinaison spatiale": "contenu",
+    "scientifiques / techniciens": "contenu",
+    "avions": "contenu"
+  },
+  "dropped_rare": [
+    "diaporama / photos",
+    "explication / démonstration",
+    "salle blanche",
+    "salle / centre de contrôle",
+    "fusée / lanceur",
+    "armée suisse",
+    "famille / public"
+  ],
+  "dropped_synonyms": [
+    "salle de conférence / réception",
+    "images astronomiques",
+    "plateau TV",
+    "centre d'entraînement"
+  ],
+  "synonym_pairs": [
+    [
+      "conférence / prise de parole",
+      "salle de conférence / réception",
+      0.8053691275167785
+    ],
+    [
+      "images astronomiques",
+      "astronomie",
+      0.7551020408163265
+    ],
+    [
+      "émission TV / plateau",
+      "plateau TV",
+      0.67
+    ],
+    [
+      "entraînement",
+      "centre d'entraînement",
+      0.6363636363636364
+    ]
+  ],
+  "params": {
+    "min_pos": 15,
+    "min_videos": 3,
+    "synonym_jaccard": 0.6,
+    "keep_synonyms": false
+  }
+}

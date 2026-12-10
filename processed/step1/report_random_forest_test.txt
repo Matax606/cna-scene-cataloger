@@ -1,0 +1,19 @@
+
+--- random_forest — TEST (103 scènes) ---
+  Accuracy             : 0.864
+                         macro    pondéré
+  Precision            : 0.451    0.867
+  Recall               : 0.420    0.864
+  F1-score             : 0.429    0.855
+
+  Détail par catégorie (support = nombre de scènes) :
+               precision    recall  f1-score   support
+
+   Conférence      0.000     0.000     0.000         1
+ Entraînement      0.000     0.000     0.000         1
+Plan de coupe      0.962     0.694     0.806        36
+    Programme      0.842     0.985     0.908        65
+
+     accuracy                          0.864       103
+    macro avg      0.451     0.420     0.429       103
+ weighted avg      0.867     0.864     0.855       103

@@ -37,7 +37,8 @@ def index_video_files(video_dir: Path) -> dict[int, Path]:
 
 
 def resolve_paths(df: pd.DataFrame, video_dir: Path | None) -> pd.DataFrame:
-    """Garde video_path s'il existe sur ta machine, sinon le reconstruit depuis --video-dir + fichier."""
+    """Garde video_path s'il existe sur ta machine, sinon le reconstruit depuis --video-dir + fichier.
+    Ne retire aucune scène : ajoute la colonne has_video (True si la vidéo est sur cette machine)."""
     df = df.copy()
     df["video_path"] = df["video_path"].fillna("").astype(str)
     exists = df["video_path"].map(lambda p: bool(p) and Path(p).is_file())
@@ -46,11 +47,8 @@ def resolve_paths(df: pd.DataFrame, video_dir: Path | None) -> pd.DataFrame:
         rebuilt = df["fichier"].map(lambda f: str(mapping.get(int(f), "")))
         df.loc[~exists, "video_path"] = rebuilt[~exists]
         exists = df["video_path"].map(lambda p: bool(p) and Path(p).is_file())
-    n_missing = int((~exists).sum())
-    if n_missing:
-        print(f"[INFO] {n_missing} scènes ignorées (vidéo absente sur cette machine), "
-              f"{int(exists.sum())} scènes gardées sur {df.loc[exists, 'fichier'].nunique()} vidéos.")
-    return df[exists]
+    df["has_video"] = exists.to_numpy()
+    return df
 
 
 def frame_times(start: float, end: float, n: int) -> list[float]:
@@ -88,6 +86,17 @@ def main() -> None:
     df = pd.read_csv(args.manifest, encoding="utf-8-sig")
     df = resolve_paths(df, args.video_dir)
 
+    # Une scène dont toutes les images sont déjà extraites reste dans l'index même si sa vidéo n'est pas
+    # sur cette machine (sinon frames_index.csv serait réécrit avec seulement les scènes dont on a la vidéo).
+    done = df["scene_uid"].map(lambda u: all((args.out_dir / str(u) / f"{i:02d}.jpg").exists()
+                                             for i in range(args.n_frames)))
+    keep = df["has_video"] | done
+    n_old = int((~df["has_video"] & done).sum())
+    n_drop = int((~keep).sum())
+    print(f"[INFO] {int(df['has_video'].sum())} scènes avec vidéo sur cette machine, {n_old} sans vidéo mais "
+          f"images déjà extraites (gardées dans l'index), {n_drop} ignorées (ni vidéo ni images).")
+    df = df[keep]
+
     n_before = len(df)
     df = df[df["duration_s"] >= args.min_duration]
     if args.skip_overlaps and "overlaps_prev" in df:
@@ -109,7 +118,7 @@ def main() -> None:
             # Chemin relatif au dossier de sortie, avec des « / » : le dossier marche sur Windows, Mac et Linux
             rows.append({"scene_uid": r["scene_uid"], "frame_idx": i, "t_s": round(t, 3),
                          "frame_path": out_file.relative_to(args.out_dir).as_posix()})
-            if not out_file.exists():
+            if not out_file.exists() and r["has_video"]:
                 jobs.append((r["video_path"], t, out_file))
 
     print(f"[INFO] {len(df)} scènes x {args.n_frames} images = {len(rows)} images ({len(jobs)} à extraire, le reste existe déjà).")
