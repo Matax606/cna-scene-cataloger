@@ -28,8 +28,9 @@ LANG_CODES = {
 _LANG_ALT = "|".join(sorted(map(re.escape, LANG_CODES), key=len, reverse=True))
 # "... avec trad. en italien" / "traduit en allemand"
 RE_TRANSLATION = re.compile(rf"(?i)\b(?:trad\.?|traduit|traduction)\s+en\s+({_LANG_ALT})\b")
-# any "... en anglais"
-RE_LANG = re.compile(rf"(?i)\ben\s+({_LANG_ALT})\b")
+# any "... en anglais", also lists like "en hébreu et anglais" / "en français, anglais"
+RE_LANG = re.compile(rf"(?i)\ben\s+((?:{_LANG_ALT})(?:\s*(?:,|et)\s*(?:{_LANG_ALT}))*)\b")
+RE_LANG_WORD = re.compile(rf"(?i)\b({_LANG_ALT})\b")
 
 
 def parse_comment(text: str) -> dict:
@@ -37,7 +38,9 @@ def parse_comment(text: str) -> dict:
     low = t.lower()
 
     translated = [LANG_CODES[m.lower()] for m in RE_TRANSLATION.findall(t)]
-    all_langs = [LANG_CODES[m.lower()] for m in RE_LANG.findall(t)]
+    all_langs = [LANG_CODES[w.lower()]
+                 for group in RE_LANG.findall(t)
+                 for w in RE_LANG_WORD.findall(group)]
     # keep order of first appearance, drop duplicates
     all_langs = list(dict.fromkeys(all_langs))
     translated = list(dict.fromkeys(translated))
